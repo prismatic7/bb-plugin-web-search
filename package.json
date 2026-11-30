@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-web-search",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "engines": {
     "bb": ">=0.50",
@@ -27,5 +27,19 @@
     "build": "tsc -p tsconfig.json",
     "bundle": "bb plugin build .",
     "test": "node --test test/search.test.ts"
+  },
+  "keywords": [
+    "bb-plugin",
+    "search",
+    "web",
+    "scrape",
+    "searxng",
+    "extract"
+  ],
+  "bbMarketplace": {
+    "category": "utilities",
+    "secondaryCategories": [
+      "agents-and-providers"
+    ]
   }
 }
