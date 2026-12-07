@@ -19,8 +19,8 @@
     "yaml": "^2.6.1"
   },
   "devDependencies": {
-    "@get-bb/plugin-sdk": "0.6.179",
-    "@types/node": "^26.6.6",
+    "@get-bb/plugin-sdk": "0.6.205",
+    "@types/node": "^26.6.11",
     "typescript": "^7.0.2"
   },
   "scripts": {
